@@ -1,0 +1,12 @@
+.venv/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.env
+*.py[cod]
+*.db
+*.sqlite3
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
