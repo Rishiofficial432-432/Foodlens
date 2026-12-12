@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title description">
+  <title id="title">FoodLens</title>
+  <desc id="description">FoodLens packaged-food label scanning and nutrition insights</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c24"/>
+      <stop offset="1" stop-color="#245b43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8d7a1"/>
+      <stop offset="1" stop-color="#e4f2c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="420" rx="28" fill="url(#background)"/>
+  <circle cx="1240" cy="68" r="220" fill="#ffffff" opacity=".035"/>
+  <circle cx="1140" cy="390" r="185" fill="#a8d7a1" opacity=".06"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="92" y="156" fill="#ffffff" font-size="76" font-weight="750">FoodLens</text>
+    <text x="96" y="211" fill="#d8ead8" font-size="27">Scan labels. Understand ingredients. Make informed choices.</text>
+    <rect x="96" y="254" width="370" height="48" rx="24" fill="#ffffff" opacity=".12"/>
+    <text x="121" y="286" fill="#e4f2c7" font-size="19" font-weight="600">OPEN FOOD DATA | FAMILY NUTRITION</text>
+  </g>
+  <g transform="translate(1010 67)">
+    <rect x="34" y="20" width="235" height="302" rx="22" fill="#f8f5e9"/>
+    <rect x="60" y="45" width="183" height="36" rx="8" fill="#2f6d4e"/>
+    <text x="75" y="70" fill="#ffffff" font-family="Arial,sans-serif" font-size="18" font-weight="700">NUTRITION FACTS</text>
+    <g stroke="#c6cbbb" stroke-width="3">
+      <path d="M60 105h183M60 139h183M60 173h183M60 207h183M60 241h183M60 275h183"/>
+    </g>
+    <g fill="#4e594d">
+      <rect x="62" y="94" width="76" height="8" rx="4"/>
+      <rect x="62" y="128" width="54" height="8" rx="4"/>
+      <rect x="62" y="162" width="68" height="8" rx="4"/>
+      <rect x="62" y="196" width="47" height="8" rx="4"/>
+      <rect x="62" y="230" width="61" height="8" rx="4"/>
+      <rect x="62" y="264" width="52" height="8" rx="4"/>
+      <rect x="194" y="94" width="36" height="8" rx="4"/>
+      <rect x="201" y="128" width="29" height="8" rx="4"/>
+      <rect x="188" y="162" width="42" height="8" rx="4"/>
+      <rect x="204" y="196" width="26" height="8" rx="4"/>
+      <rect x="194" y="230" width="36" height="8" rx="4"/>
+      <rect x="201" y="264" width="29" height="8" rx="4"/>
+    </g>
+    <circle cx="308" cy="111" r="40" fill="url(#accent)"/>
+    <path d="M294 111l10 10 20-23" fill="none" stroke="#245b43" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+    <rect x="281" y="205" width="72" height="72" rx="16" fill="#ffffff" opacity=".12"/>
+    <g fill="#e4f2c7">
+      <rect x="296" y="219" width="5" height="42" rx="2"/>
+      <rect x="305" y="219" width="3" height="42" rx="1"/>
+      <rect x="312" y="219" width="7" height="42" rx="2"/>
+      <rect x="324" y="219" width="3" height="42" rx="1"/>
+      <rect x="331" y="219" width="5" height="42" rx="2"/>
+      <rect x="341" y="219" width="3" height="42" rx="1"/>
+    </g>
+  </g>
+</svg>
